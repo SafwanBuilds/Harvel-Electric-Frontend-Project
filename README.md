@@ -17,7 +17,8 @@ frontend development concepts.
 - JavaScript (ES6)  
 
 ## Screenshots
-
+main.png
+list.png
 
 
 ## ⚙️ Installation & Usage
