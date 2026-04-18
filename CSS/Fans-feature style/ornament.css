@@ -1,0 +1,48 @@
+.heading h1{
+    font-family: 'Montserrat';
+    padding-top: 40px;
+    text-align: center;
+    font-weight: 100;
+    color: #0A58CA;
+}
+.feature-box{
+    width: 100%;
+    height: 420px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 5px;
+}
+.pic-col-1{
+    width: 49%;
+    height: 420px;
+    background-color: rgb(255, 255, 255);
+}
+.pic-col-1 img{
+    width: 100%;
+    height: 350px;
+    justify-content: center ;
+    margin-top: 32px;
+}
+.detail-col{
+    width: 49%;
+    height: 420px;
+    background-color:rgb(255, 255, 255);
+    display: flex;                                                          
+    flex-direction: column;
+    margin-left: 51%;
+    margin-top: -420px;
+}
+.detail-col h3{
+    font-size: 16px;
+    margin-top: 27px;
+    color: #0A58CA;
+}
+.specs-heading{
+    color: #0A58CA;
+    font-size: 16px;
+}
+.detail-col p{
+    font-size: 11px;
+}
+.price-tag, .price-tag span{
+    color: #0A58CA;
+}

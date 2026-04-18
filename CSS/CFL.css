@@ -1,0 +1,342 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('/CSS/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-weight: 370; 
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    overflow-x: hidden; 
+}
+.heading{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 80px;
+    border-bottom: 2px solid #0A58CA;
+    display: inline-block;
+    
+}
+.heading h1{
+    font-family: 'Montserrat';
+    padding-top: 40px;
+    text-align: center;
+    font-weight: 100;
+    color: #0A58CA;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.heading button{
+     outline: none;
+     background-color:#0A58CA;
+     color: white;
+     border: none;
+     padding: 0%;
+     width: 117px;
+     height: 25px;
+     border-radius: 7px;
+     font-size: 12px;
+     margin-left: 690px;
+}
+.spacebox{
+    width: 100%;
+    height: 50px;
+    background-color: #ffffff;
+}
+/* Card Row 1 Starts */
+.cardrow1{
+    background-color: #ffffff;
+    width: 100%;
+    height: 320px;
+}
+/* Card#01 */
+.card1row1{
+    width:26%;
+    height: 277px;
+    background-color: rgb(207, 207, 207);
+    margin-left: 23px;
+    float: left;
+    margin-top:10px;
+}
+.card1row1:hover, .card2row1:hover, .card3row1:hover{
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.5);
+}
+.card1row1 .piccard1-text h6 span button{
+   margin-top: 20px;
+}
+.card1row1 .piccard1-text button{
+    margin-left: 75px;
+}
+.piccard1 img{
+    width: 100%;
+    height:220px;
+    position: relative;
+    overflow: hidden;
+}
+.piccard1-text{
+    width: 100%;
+    height: 85px;
+    background-color: #e0e0e0;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: space-between; */
+}
+.piccard1-text p, h6{
+    font-size: 12px;
+    font-family: 'Montserrat';
+    font-weight: 100;
+    margin-top: 20px;
+    color: #0A58CA;
+    cursor: pointer;
+}
+
+.piccard1-text h6 span button{
+    background-color: #0A58CA;
+    color: #ffffff;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 10px;
+    width: 69px;
+    height: 18px;
+    margin-bottom: 35px;
+    margin-left: 65px;
+} 
+ Card Container
+.piccard1-text h5{
+    font-family: 'Montserrat';
+    margin-top: 20px;
+    color: #0A58CA;
+}
+.piccard1{
+    width: 100%;
+    height: 200px;
+    background-color: #0A58CA;
+    position: relative;
+}
+
+.piccard1:hover .overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+/* --- Buttons Styling --- */
+
+.overlay {
+    width: 100%;
+    height: 220px;
+    position: absolute;
+    top: 0px;
+    left: 0;
+    z-index: 2;
+
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    
+    opacity: 0; 
+    visibility: hidden; 
+    
+    background-color: transparent; 
+    transition: all 0.4s ease; 
+}
+
+
+.piccard1:hover .overlay {
+    opacity: 1; 
+    visibility: visible; 
+    background-color: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+
+.overlay button {
+    padding: 10px 22px;
+    background: transparent;     
+    color: #ffffff;             
+    border: 2px solid #ffffff;  
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;  
+    letter-spacing: 1px;        
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease;  
+    width: 165px;               
+}
+
+.overlay button:hover {
+    background-color: #ffffff;   
+    color: #0A58CA;              
+    transform: scale(1.05);      
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+/* Card#02 */
+.card2row1{
+    width:26%;
+    height: 277px;
+    background-color: rgb(255, 154, 30);
+    margin-left: 68px;
+    float: left;
+    margin-top:10px;
+}
+.card2row1 .piccard1-text h6 span button{
+   margin-top: 20px;
+}
+/* Card#03 */
+.card3row1{
+    width:26%;
+    height: 277px;
+    background-color: rgb(89, 71, 48);
+    margin-left: 75px;
+    float: left;
+    margin-top:10px;
+}
+.card2row2 .piccard1-text h6 span button{
+   margin-top: 20px;
+}
+/* Card Row 02 */
+
+.cardrow2{
+    background-color: #ffffff;
+    width: 100%;
+    height: 310px;
+}
+.card1row2{
+    width:26%;
+    height: 277px;
+    background-color: bisque;
+    margin-left: 23px;
+    float: left;
+    margin-top:10px;
+}
+.card2row2{
+    width:26%;
+    height: 277px;
+    background-color: rgb(255, 154, 30);
+    margin-left: 68px;
+    float: left;
+    margin-top:10px;
+}
+.card3row2{
+    width:26%;
+    height: 277px;
+    background-color: rgb(89, 71, 48);
+    margin-left: 75px;
+    float: left;
+    margin-top:10px;
+}
+.card1row2:hover, .card2row2:hover, .card3row2:hover{
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.5);
+}
+.sett{
+    margin-top: 33px;
+}
+.card1row1, .card2row1, .card3row1, .card1row2, .card2row2, .card3row2{
+    box-shadow: 0px 10px 20px 5px rgba(139, 135, 135, 0.5);
+}
+.empty{
+    width: 100%;
+    height: 40px;
+}
+
+@media screen and (max-width: 823px) {
+    
+    /* 1. Main Rows Adjustment */
+    .cardrow1, .cardrow2 {
+        display: flex !important;
+        flex-wrap: wrap !important; 
+        justify-content: center !important;
+        height: auto !important; 
+        gap: 25px !important;
+        padding: 20px 10px !important;
+    }
+
+    /* 2. Cards Width for 820px (2 per row) */
+    .card1row1, .card2row1, .card3row1, 
+    .card1row2, .card2row2, .card3row2 {
+        width: 45% !important; 
+        float: none !important; 
+        margin: 0 !important; 
+        height: auto !important;
+        min-width: 280px; 
+        min-height: 320px;
+    }
+
+    /* 3. Heading & Price List Button Center */
+    .heading {
+        height: auto !important;
+        padding-bottom: 20px !important;
+        text-align: center !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .heading h1 {
+        padding-top: 20px !important;
+    }
+
+    .heading button {
+        margin: 15px auto 10px auto !important; 
+        display: block !important;
+        position: static !important;
+    }
+
+    
+    .piccard1-text {
+        height: auto !important;
+        min-height: 90px !important;
+        padding: 10px !important;
+    }
+
+    .piccard1-text p {
+        margin-top: 10px !important;
+        font-size: 11px !important;
+        line-height: 1.2 !important;
+    }
+
+    .piccard1-text h6 {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        margin-top: 15px !important;
+    }
+
+    .piccard1-text h6 span button {
+        margin: 0 !important; 
+        position: static !important;
+        width: 80px !important;
+    }
+    
+    
+    .spacebox {
+        height: 20px !important;
+    }
+}
+
+/* --- SMALL MOBILE VIEW (480px) --- */
+@media screen and (max-width: 480px) {
+    .card1row1, .card2row1, .card3row1, 
+    .card1row2, .card2row2, .card3row2 {
+        width: 92% !important; 
+    }
+}
+@media screen and (max-width: 823px) {
+    
+    .card1row1, .card2row1, .card3row1, 
+    .card1row2, .card2row2, .card3row2 {
+        background-color: #e0e0e0 !important; 
+        height: auto !important; 
+        overflow: hidden !important;
+        border-radius: 8px; 
+    }
+
+    .piccard1-text {
+        background-color: #e0e0e0 !important; 
+    }
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvel Electric | CFL Lamps</title>
+    <link rel="icon" type="image/png" class="favivon" href="/Images/Logo BNDW.jpg">
+    <!-- CSS Link -->
+     <link rel="stylesheet" href="/CSS/CFL.css">
+     <!-- Index Css Link -->
+      <link rel="stylesheet" href="/CSS/index.css">
+      <!-- Fan CSS Link -->
+       <link rel="stylesheet" href="fans-features/">
+    <!-- BootStrap CDN -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+     <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <!-- Animation CDN -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+</head>
+<body>
+<!-- Navbar Starts -->
+ <div class="nav">
+
+<div class="logo">
+<img class="Logo" src="/Images/Logo.png" alt="">
+</div>
+
+<div class="hamburger" id="hamburger">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+  <!-- Menu Items  -->
+  <ul class="ul" id="nav-menu">
+    <li><a href="/HTML/index.html" target="">Home</a></li>
+    <li><a href="/HTML/About.html">About</a></li>
+    <!-- <li><a href="">Product</a></li> -->
+      <li class="has-dropdown">
+    <a href="">Products</a>
+    <ul class="product-dropdown">
+      <li><a href="/HTML/Fans.html" target="_blank">FANS</a></li>
+      <li><a href="/HTML/WaterHeater.html" target="_blank">Water Heater</a></li>
+      <li><a href="/HTML/CFL.html" target="_blank">CFL Lamp</a></li>
+      <li><a href="">Others</a></li>
+    </ul>
+  </li>
+    <li><a href="/HTML/Contact.html" target="_blank">Contact</a></li>
+  </ul>
+
+ <div class="searchbox">
+  <input class="input" type="text" autocomplete="off" id="productSearch" list="productOptions" placeholder="Search the Products">
+  <div id="suggestionBox" class="suggestion-box"></div>
+  <span onclick="gotopage()"><i class="fa-solid fa-magnifying-glass"></i></span>
+  
+</div>
+
+ <div class="cart-wrapper" style="position: relative; display: inline-block;">
+  <i class="fa-solid fa-cart-shopping"></i>
+  <span id="cart-count" style="
+        position: absolute; 
+        top: -8px; 
+        right: -10px; 
+        background: #FACC15; 
+        color: white; 
+        border-radius: 50%; 
+        padding: 2px 6px; 
+        font-size: 10px; 
+        display: none;
+        margin-left: 5px;
+        display: none; ">0</span>
+  <i class="fa-solid fa-user"></i>
+  </div>
+  <!-- Menu Items -->
+ </div>
+<!-- Navbar Ends -->
+<!-- Heading -->
+ <div class="heading">
+    <h1><b>CFL Lamp</b></h1>
+    <a href="/Product Details/CFL/PriceList-Harvel CFL-2026.xlsx"><button>Download Price List</button></a> 
+ </div>
+ <div class="spacebox"></div>
+    <div class="cardrow1">
+        <!-- Row-01 Starts -->
+         <div class="card1row1">
+            <div class="piccard1">
+                <img src="/Images/CFL/Lamp-1.jpg" alt="">
+                <div class="overlay">
+                    <a href="/HTML/CFL-features/Lamp1.html">
+                    <button>Qick View</button>
+                    </a>
+                    <a href="/Product Details/CFL/Product Specification Sheet- Lamp1.docx">
+                    <button>Download PDF</button>
+                    </a>
+                </div>
+            </div>
+            <div class="piccard1-text">
+                <p><b>Harvel Spiral High-Lumen CFL</b></p>
+                <h6><b>Rs.849 </b><span><button class="botn" onclick="addToCart()">Add To Cart</button></span></h6>
+            </div>
+         </div>
+         <div class="card2row1">
+             <div class="piccard1">
+                <img src="/Images/CFL/Lamp-2.jpg" alt="">
+                <div class="overlay">
+                     <a href="/HTML/CFL-features/Lamp2.html">
+                    <button>Qick View</button>
+                    </a>
+                    <a href="/Product Details/CFL/Product Specification Sheet- Lamp2.docx">
+                    <button>Download PDF</button>
+                    </a>
+                </div>
+            </div>
+            <div class="piccard1-text">
+                <p><b>Harvel Glass Globe CFL Bulb</b></p>
+                <h6><b>Rs.549 </b><span><button class="botn" onclick="addToCart()">Add To Cart</button></span></h6>
+            </div>
+         </div>
+         <div class="card3row1">
+             <div class="piccard1">
+                <img src="/Images/CFL/Lamp-3.jpg" alt="">
+                <div class="overlay">
+                     <a href="/HTML/CFL-features/Lamp3.html">
+                    <button>Qick View</button>
+                    </a>
+                    <a href="/Product Details/CFL/Product Specification Sheet- Lamp3.docx">
+                    <button>Download PDF</button>
+                    </a>
+                </div>
+            </div>
+            <div class="piccard1-text">
+                <p>Harvel Focus Cone Reflector CFL Bulb</p>
+                <h6><b>Rs.650 </b><span><button class="botn" onclick="addToCart()">Add To Cart</button></span></h6>
+            </div>
+         </div>
+         
+        <!-- Row-01 Ends -->
+    </div>
+    <!-- Row-02 Starts -->
+     <div class="cardrow2">
+        
+         <div class="card1row2">
+            <div class="piccard1">
+                <img src="/Images/CFL/Lamp-4.jpg" alt="">
+                <div class="overlay">
+                     <a href="/HTML/CFL-features/Lamp4.html">
+                    <button>Qick View</button>
+                    </a>
+                    <a href="/Product Details/CFL/Product Specification Sheet- Lamp4.docx">
+                    <button>Download PDF</button>
+                    </a>
+                </div>
+            </div>
+            <div class="piccard1-text">
+                <p>Harvel Ultra-Glow U-Tube (Color Series)</p>
+                <h6><b>Rs.400 </b><span><button class="botn" onclick="addToCart()">Add To Cart</button></span></h6>
+            </div>
+         </div>
+         <div class="card2row2">
+             <div class="piccard1">
+                <img src="/Images/CFL/Lamp-5.jpg" alt="">
+                <div class="overlay">
+                    <a href="/HTML/CFL-features/Lamp5.html">
+                    <button>Qick View</button>
+                    </a>
+                    <a href="/Product Details/CFL/Product Specification Sheet- Lamp5.docx">
+                    <button>Download PDF</button>
+                    </a>
+                </div>
+            </div>
+            <div class="piccard1-text">
+                <p>Harvel Pro-Diffuser CFL Bulb</p>
+                <h6><b>Rs.380 </b><span><button class="botn" onclick="addToCart()">Add To Cart</button></span></h6>
+            </div>
+         </div>
+         <div class="card3row2">
+             <div class="piccard1">
+                <img src="/Images/CFL/Lamp-6.jpg" alt="">
+                <div class="overlay">
+                    <a href="/HTML/CFL-features/Lamp6.html">
+                    <button>Qick View</button>
+                    </a>
+                    <a href="/Product Details/CFL/Product Specification Sheet- Lamp6.docx">
+                    <button>Download PDF</button>
+                    </a>
+                </div>
+            </div>
+            <div class="piccard1-text">
+                <p>Harvel Vintage Edison LED Filament</p>
+                <h6 class="sett"><b>Rs.650 </b><span><button class="botn" onclick="addToCart()">Add To Cart</button></span></h6>
+            </div>
+         </div>
+    </div>
+    <!-- Row-02 Starts -->
+<div class="empty">
+    
+</div>
+<!-- Footer Starts -->
+<footer>
+  <div class="footer">
+    <div class="foot-company">
+      <img src="/Images/Logo.png" alt="">
+      <h3>Harvel<br>Electric</h3>
+      <p>Harvel Electric provides high-quality, energy-saving <br> electrical solutions for modern homes. We focus on <br> innovation and safety in every product, from fans to <br> geysers. Dedicated to <br>
+      <br>
+      <span class="lastline">Quality You Can Trust, Energy You Can Save !</span>
+     </p>
+     <h5>Follow Us On</h5>
+     
+    <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+    <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://x.com/" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+    <a href="https://mail.google.com/" target="_blank"><i class="fa-regular fa-envelope"></i></a>
+
+
+    </div>
+    <div class="QuickNav">
+      <h3>Quick Navigation</h3>
+      <ul class="footer-link">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="/HTML/About.html" target="_blank">About Us</a></li>
+        <li><a href="#product-section">Our Products</a></li>
+    </ul>
+    </div>
+    <div class="location">
+      <h3>Contact & location</h3>
+      <ul class="icons">
+        <li><i class="fa-solid fa-phone"></i></li>
+        <li><i class="fa-solid fa-envelope"></i></li>
+        <li><i class="fa-solid fa-clock"></i></li>
+        <li><i class="fa-solid fa-location-dot"></i></li>
+        </ul>
+        <p class="Contact">111-222-333</p>
+        <p class="email">info@harvelelectric.com</p>
+        <p class="time">Mon - Sat: 9:00 AM - 6:00 PM</p>
+        <map class="shop-location" name="shop-location"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57901.48067467462!2d67.04929801953122!3d24.903351994714477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb3396d8dd9916d%3A0x8747518db9005d10!2sHarvel%20Electric!5e0!3m2!1sen!2s!4v1767266215783!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></map>
+        </div>
+        </div>
+</footer>
+ <!-- Footer Ends -->
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+
+    hamburger.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+    });
+</script>
+  <script src="/JavaScript/searchbar.js"></script>
+  <script src="/JavaScript/addtocart.js"></script>
+</body>
+</html>

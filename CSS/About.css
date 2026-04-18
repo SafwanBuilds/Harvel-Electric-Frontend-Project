@@ -1,0 +1,217 @@
+html, body {
+    max-width: 100%;
+    overflow-x: hidden; 
+    margin: 0;
+    padding: 0;
+}
+.mainhead{
+    width: 100%;
+    height: 80px;
+    border-bottom: 2px solid #0A58CA;
+    display: inline-block;
+}
+.mainhead h1{
+    font-family: 'Montserrat';
+    padding-top: 40px;
+    text-align: center;
+    font-weight: 100;
+    color: #0A58CA;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.bigbox{
+    width: 100%;
+    height: 500px
+}
+.company-head, .Mission-head, .Value-head{
+    font-size:40px;
+    font-family: 'Montserrat';
+    text-align: center;
+    margin-top: 20px;
+    color: #0A58CA;
+    background-color: rgb(255, 255, 255);
+}
+.Mission-head, .Value-head{
+    margin-top: 34px;
+}
+.company-box, .main-mission-box, .main-value-box{
+    width: 97%;
+    height: 230px;
+    background-color: #F8F9FA;
+    margin-left: 1.9%;
+    margin-top: 5px;
+    border-radius: 7px;
+    box-shadow: 0 10px 30px rgba(10, 88, 202, 0.25);
+    transition: transform 0.3s ease;
+}
+.company-box{
+    margin-top: 18px;
+}
+.main-mission-box{
+    margin-top: 18px;
+}
+.company-box:hover, .main-mission-box:hover, .main-value-box:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(10, 88, 202, 0.4);
+}
+.company-box img{
+    width: 200px;
+    height: 200px;
+    margin-left: 120px;
+    margin-top: 17px;
+    border-radius: 4px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); 
+    transition: all 0.3s ease;
+}
+.main-mission-box img{
+    width: 250px !important;
+    margin-left: 100px !important ;
+}
+.company-box img:hover, .main-mission-box img:hover, .main-value-box img:hover{
+    transform: scale(1.02); 
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2); 
+}
+.main-value-box img{
+    width: 250px !important;
+    margin-left: 70px !important;
+}
+.compbox, .mini-mission-box{
+    width: 50%;
+    height: 200px;
+    float: left;
+    margin-top: 15px;
+    margin-left: 10px;
+    background-color:#0A58CA;
+    border-radius: 7px;
+    box-shadow: rgba(0, 0, 0, 0.7);
+}
+.compbox:hover, .mini-mission-box:hover, .mini-value1-box:hover
+.mini-value2-box:hover, .mini-value3-box:hover
+{
+    transform: scale(1.02); 
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2); 
+}
+.mini-value1-box:hover, .mini-value2-box:hover
+{
+    transform: scale(1.02); 
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2); 
+}
+.compbox p,.mini-mission-box p{
+    font-size: 11px;
+    justify-content: center;
+    line-height: 1.6;
+    font-family: 'Montserrat';
+    padding-top:22px;
+    color: #ffffff;
+    padding-left: 5px;
+}
+.mini-mission-box p{
+   padding-top: 30px;
+   padding-left: 8px;
+}
+.compbox p strong,.mini-mission-box p strong{
+    color: #FACC15;
+}
+.main-mission-box img{
+    width: 200px;
+    height: 200px;
+    margin-left: 120px;
+    margin-top: 17px;
+    border-radius: 4px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); 
+    transition: all 0.3s ease;
+}
+.main-value-box img{
+    width: 200px;
+    height: 200px;
+    margin-left: 120px;
+    margin-top: 17px;
+    border-radius: 4px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); 
+    transition: all 0.3s ease;
+}
+.mini-value1-box, .mini-value2-box, .mini-value3-box{
+    width: 125px;
+    height: 125px;
+    background-color:#0A58CA;
+    margin-left: 20px;
+    float: left;
+    margin-top: 45px;
+    border-radius: 7px;
+}
+.mini-value1-box h5, .mini-value2-box h5, .mini-value3-box h5{
+font-family: 'Montserrat';
+text-align: center;
+padding-top: 36px;
+color: #FACC15;
+padding-right: 5px;
+}
+.mini-value3-box h5{
+    padding-right: 0px;
+}
+.space-box{
+    height: 17px;
+}
+
+/* --- TABLETS & SMALL LAPTOPS (Max 1024px) --- */
+@media screen and (max-width: 1024px) {
+    .bigbox { height: auto; margin-bottom: 30px; }
+    .company-box img, .main-mission-box img, .main-value-box img {
+        margin-left: 50px !important;
+    }
+}
+
+/* --- MOBILE PHONES (Max 768px) --- */
+@media screen and (max-width: 768px) {
+    
+    /* 1. Resetting Container Heights */
+    .bigbox { height: auto !important; padding-bottom: 20px; }
+    .company-box, .main-mission-box, .main-value-box { 
+        height: auto !important; 
+        display: flex; 
+        flex-direction: column; 
+        align-items: center;
+        padding-bottom: 20px;
+    }
+
+    /* 2. Text Boxes (compbox & mini-mission) */
+    .compbox, .mini-mission-box {
+        width: 95% !important; 
+        float: none !important; 
+        margin: 15px auto !important;
+        height: auto !important;
+        padding: 15px;
+    }
+
+    .compbox p, .mini-mission-box p {
+        font-size: 14px !important; 
+        padding: 10px;
+        text-align: center;
+    }
+
+   
+    .company-box img, .main-mission-box img, .main-value-box img {
+        width: 180px !important;
+        height: 180px !important;
+        margin: 10px auto !important; 
+    }
+
+    .mini-value1-box, .mini-value2-box, .mini-value3-box {
+        width: 90% !important;
+        height: 80px !important;
+        margin: 10px auto !important;
+        float: none !important;
+    }
+    .mini-value1-box h5, .mini-value2-box h5, .mini-value3-box h5 {
+        padding-top: 15px !important;
+        font-size: 16px;
+    }
+
+    
+    .mainhead h1 { font-size: 25px; padding-top: 25px; }
+    .company-head h4 { font-size: 28px; }
+}
+
+/* --- VERY SMALL MOBILES (Max 480px) --- */
+@media screen and (max-width: 480px) {
+    .compbox p, .mini-mission-box p { font-size: 12px !important; }
+}

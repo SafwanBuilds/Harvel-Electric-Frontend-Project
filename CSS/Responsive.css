@@ -1,0 +1,47 @@
+/* --- 1. TABLETS KE LIYE (iPad, Tablets) --- */
+@media screen and (max-width: 1024px) {
+    .nav {
+        padding: 10px 20px;
+    }
+    .footer {
+        height: auto;
+        padding: 30px;
+    }
+    /* Yahan boxes 50% width par behtar lagte hain */
+    .foot-company, .QuickNav, .location {
+        width: 45%; 
+    }
+}
+
+/* --- 2. MOBILE PHONES KE LIYE (Android, iPhone) --- */
+@media screen and (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .ul {
+        display: none; /* Mobile menu ke liye */
+    }
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+    .foot-company, .QuickNav, .location {
+        width: 100% !important; /* Mobile par full width */
+        margin-left: 0;
+    }
+    /* Logo center karne ke liye */
+    .foot-company img {
+        margin: 0 auto;
+    }
+}
+
+/* --- 3. CHOTAY MOBILE KE LIYE (iPhone SE, Small Screens) --- */
+@media screen and (max-width: 480px) {
+    .mainhead h1 {
+        font-size: 22px;
+    }
+    .lastline {
+        font-size: 11px;
+    }
+}
